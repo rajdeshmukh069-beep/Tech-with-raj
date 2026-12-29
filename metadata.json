@@ -1,0 +1,6 @@
+{
+  "name": "Crumb & Ledger",
+  "description": "Bakery income and expense tracking dashboard with interactive charts, financial analytics, and category budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

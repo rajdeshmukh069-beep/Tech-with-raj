@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Bold matte poster color palette */
+  --color-canvas: #F7F4EC;
+  --color-surface: #FFFFFF;
+  --color-ink: #181615;
+  --color-ink-muted: #57534E;
+  --color-hairline: #E0DAD0;
+  --color-hairline-strong: #C9C1B3;
+  --color-income: #0D8A5B;
+  --color-income-soft: #E3F5ED;
+  --color-expense: #D63333;
+  --color-expense-soft: #FCE9E9;
+  --color-amber: #E08E0B;
+  --color-amber-soft: #FEF5E1;
+  --color-cobalt: #1E40AF;
+  --color-cobalt-soft: #E8EEFC;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean custom scrollbars for wide ledger tables */
+.ledger-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.ledger-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ledger-scroll::-webkit-scrollbar-thumb {
+  background-color: #C9C1B3;
+  border-radius: 4px;
+}
+
+.ledger-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #9E9587;
+}
